@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极客利润计算器 - 高精度财务工具</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            /* 采用黑体字体栈 */
+            font-family: "PingFang SC", "Lantinghei SC", "Microsoft YaHei", "HanHei SC", "Heiti SC", "SimHei", sans-serif;
+            background-color: #050505;
+            color: #e2e8f0;
+            -webkit-font-smoothing: antialiased;
+        }
+        .geek-border {
+            border: 1px solid #1e293b;
+            box-shadow: 0 0 20px rgba(0,0,0,0.7);
+        }
+        .geek-input {
+            background: #0f172a;
+            border: 1px solid #1e293b;
+            color: #34d399;
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .geek-input:focus {
+            border-color: #10b981;
+            outline: none;
+            box-shadow: 0 0 15px rgba(16, 185, 129, 0.15);
+            background: #111b2e;
+        }
+        .neon-text {
+            text-shadow: 0 0 10px rgba(16, 185, 129, 0.4);
+        }
+        .copy-btn {
+            opacity: 0;
+            transition: opacity 0.2s;
+        }
+        .result-group:hover .copy-btn {
+            opacity: 1;
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/"
+  }
+}
+</script>
+</head>
+<body class="min-h-screen">
+    <div id="root"></div>
+</body>
+</html>
